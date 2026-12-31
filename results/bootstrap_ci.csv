@@ -1,0 +1,4 @@
+policy,profit_low_95,profit_high_95
+A. Heuristic (recency),-6450.0,-6450.0
+B. Churn-only,-6450.0,-6450.0
+C. Expected value,2394.6116812499995,6479.393456249999

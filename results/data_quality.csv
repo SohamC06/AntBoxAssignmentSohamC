@@ -1,0 +1,8 @@
+step,rows,revenue
+raw rows in,1067371,19287250.56799999
+removed: overlap between sheets,22523,377488.45
+removed: exact duplicate line,11812,54228.420000000006
+removed: missing Customer ID,235151,2565542.4099999997
+"removed: non-product code (postage, fees, manual)",3662,-68623.25199999998
+removed: zero or negative price,60,0.0
+clean rows out,794163,16358614.54
